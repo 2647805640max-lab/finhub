@@ -1,31 +1,31 @@
 {
-    "overall":  "warn",
-    "checkedAt":  "2026-12-07T09:51:01+08:00",
+    "overall":  "ok",
+    "checkedAt":  "2026-12-07T10:06:01+08:00",
     "tasks":  [
                   {
                       "name":  "runner",
                       "verdict":  "ok",
-                      "ageMin":  1
+                      "ageMin":  0
                   },
                   {
                       "name":  "pipeline",
                       "verdict":  "ok",
-                      "ageMin":  7
+                      "ageMin":  4
                   },
                   {
                       "name":  "qis",
                       "verdict":  "ok",
-                      "ageMin":  7
+                      "ageMin":  4
                   },
                   {
                       "name":  "factors",
                       "verdict":  "ok",
-                      "ageMin":  80
+                      "ageMin":  95
                   },
                   {
                       "name":  "automation",
-                      "verdict":  "warn",
-                      "ageMin":  34
+                      "verdict":  "ok",
+                      "ageMin":  21
                   },
                   {
                       "name":  "vps",

@@ -1,11 +1,11 @@
 {
     "overall":  "fail",
-    "checkedAt":  "2026-12-15T20:36:01+08:00",
+    "checkedAt":  "2026-12-15T21:06:01+08:00",
     "tasks":  [
                   {
                       "name":  "runner",
                       "verdict":  "fail",
-                      "ageMin":  168
+                      "ageMin":  198
                   },
                   {
                       "name":  "pipeline",
@@ -20,17 +20,17 @@
                   {
                       "name":  "factors",
                       "verdict":  "ok",
-                      "ageMin":  725
+                      "ageMin":  755
                   },
                   {
                       "name":  "automation",
-                      "verdict":  "ok",
-                      "ageMin":  33
+                      "verdict":  "warn",
+                      "ageMin":  32
                   },
                   {
                       "name":  "vps",
-                      "verdict":  "fail",
-                      "ageMin":  169
+                      "verdict":  "ok",
+                      "ageMin":  3
                   }
               ]
 }
